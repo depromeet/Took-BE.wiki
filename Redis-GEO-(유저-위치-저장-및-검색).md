@@ -1,10 +1,10 @@
 ### 관련 문서
 
-[[근처에 있는 사용자 조회 기능: Redis Geospatial가 적합한 선택일까?](https://hoya324.tistory.com/entry/%EA%B7%BC%EC%B2%98%EC%97%90-%EC%9E%88%EB%8A%94-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A1%B0%ED%9A%8C-%EA%B8%B0%EB%8A%A5-Redis-Geospatial%EA%B0%80-%EC%A0%81%ED%95%A9%ED%95%9C-%EC%84%A0%ED%83%9D%EC%9D%BC%EA%B9%8C)](https://hoya324.tistory.com/entry/%EA%B7%BC%EC%B2%98%EC%97%90-%EC%9E%88%EB%8A%94-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A1%B0%ED%9A%8C-%EA%B8%B0%EB%8A%A5-Redis-Geospatial%EA%B0%80-%EC%A0%81%ED%95%A9%ED%95%9C-%EC%84%A0%ED%83%9D%EC%9D%BC%EA%B9%8C)
+[근처에 있는 사용자 조회 기능: Redis Geospatial가 적합한 선택일까?](https://hoya324.tistory.com/entry/%EA%B7%BC%EC%B2%98%EC%97%90-%EC%9E%88%EB%8A%94-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A1%B0%ED%9A%8C-%EA%B8%B0%EB%8A%A5-Redis-Geospatial%EA%B0%80-%EC%A0%81%ED%95%A9%ED%95%9C-%EC%84%A0%ED%83%9D%EC%9D%BC%EA%B9%8C)
 
 ---
 
-[[Redis geo](http://redisgate.kr/redis/command/geo.php)](http://redisgate.kr/redis/command/geo.php)
+[Redis geo](http://redisgate.kr/redis/command/geo.php)
 
 Redis Geo는 Redis 3.2 버전부터 추가된 지리 공간 데이터를 처리하기 위한 특수 기능입니다. 이 기능을 사용하면 위도와 경도 좌표를 저장하고, 지리적 거리 계산, 반경 내 요소 검색 등의 작업을 매우 효율적으로 수행할 수 있습니다.
 
@@ -176,5 +176,3 @@ Parameters:
 3. **부하 분산**:
     - 지역별 샤딩 (geohash 기반)
     - 읽기 전용 복제본으로 조회 부하 분산
-
-이 설계는 대규모 사용자를 처리하면서도 실시간에 가까운 위치 검색이 가능하며, Redis의 인메모리 특성을 활용해 응답 시간을 최소화할 수 있습니다. 클라이언트에서 정기적으로 위치를 업데이트하고, 필요할 때 근처 사용자를 빠르게 조회할 수 있습니다.
