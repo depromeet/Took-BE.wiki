@@ -1,14 +1,6 @@
-# 👉 TOOK BE Wiki
+# 👉 Took-BE Wiki
 
 **첫 만남의 순간 툭! 공유하는 디지털 명함 서비스의 백엔드 위키 입니다.**
-
----
-
-## 🛠️ Tech Stack
-
-**Backend:** Java 17, Spring Boot 3.0+, Spring Security, JPA  
-**Database:** MySQL, Redis  
-**Infrastructure:** AWS (EC2, RDS, S3), Docker, GitHub Actions  
 
 ---
 
